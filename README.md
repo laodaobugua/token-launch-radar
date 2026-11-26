@@ -1,5 +1,9 @@
 # Token Launch Radar
 
+[![token-radar-01 on make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/c/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/laodaobugua/token-launch-radar/rank.svg)](https://make.fun/c/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/laodaobugua/token-launch-radar/reward.svg)](https://make.fun/c/token-radar-01)
+
 A make.fun **token-radar-01** entry. It reads the competition's sealed DefiLlama snapshot,
 finds the protocols whose token does not exist yet, prices each one from the snapshot's own
 evidence, and ranks them on a static dashboard with a farm plan for every row.
